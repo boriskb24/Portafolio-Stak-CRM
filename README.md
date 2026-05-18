@@ -26,7 +26,7 @@ El proyecto está construido con un stack full-stack moderno, tipado y enfocado 
 
 ## 📸 Galería y Capturas de Pantalla
 
-*(Instrucciones: Reemplaza las rutas entre paréntesis con las fotos reales de tu proyecto. Puedes tomar capturas de tu pantalla y guardarlas en una carpeta para enlazarlas aquí).*
+
 
 ### 1. Panel Principal (Dashboard)
 > *Vista general de las métricas, tareas pendientes y actividades recientes del equipo.*
